@@ -1,0 +1,3 @@
+{% extends "base.html" %}
+{% block title %}show grade{% endblock title %}
+{% block contetnt %} {% for i in gr%}<h2>students name:{{i.student}} course:{{i.course}} score:{{i.score}}</h2>{% endfor %}{% endblock contetnt %}

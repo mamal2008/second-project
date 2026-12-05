@@ -1,0 +1,3 @@
+{% extends "base.html" %}
+{% block title %}show student{% endblock title %}
+{% block contetnt %} {% for i in st %}<h2>name:{{i.name}} last name:{{i.last_name}} age:{{i.age}}</h2>{% endfor %}{% endblock contetnt %}

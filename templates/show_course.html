@@ -1,0 +1,3 @@
+{% extends "base.html" %}
+{% block title %}show course{% endblock title %}
+{% block contetnt %} {% for i in co %}<h2>name:{{i.name}} unit{{i.unit}}</h2>{% endfor %}{% endblock contetnt %}

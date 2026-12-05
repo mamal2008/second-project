@@ -1,0 +1,3 @@
+{% extends "base.html" %}
+{% block title %} show teacher course{% endblock title %}
+{% block contetnt %}{% for i in tc %}<h2>teacher:{{i.teacher}} course:{{i.course}} semaster:{{i.semaster}}</h2>{% endfor %}{% endblock contetnt %}
